@@ -1,0 +1,115 @@
+18:07:29.678 [main] INFO  - Go to my account statted
+18:12:23.113 [main] INFO  - Go to my account statted
+18:14:25.316 [main] INFO  - Go to my account statted
+18:17:23.619 [main] INFO  - Go to my account statted
+23:56:03.583 [main] INFO  - Go to my account statted
+23:56:04.478 [main] INFO  - Entering email and password.. 
+23:56:04.913 [main] INFO  - clicked on login button...
+15:48:14.810 [main] INFO  - Go to my account statted
+15:48:15.348 [main] INFO  - Entering email and password.. 
+15:48:15.688 [main] INFO  - clicked on login button...
+15:48:24.013 [main] INFO  - Go to my account statted
+15:48:24.541 [main] INFO  - Entering email and password.. 
+15:48:24.885 [main] INFO  - clicked on login button...
+16:06:19.030 [main] INFO  - Go to my account statted
+16:06:22.731 [main] INFO  - Go to my account statted
+16:06:32.616 [main] INFO  - Go to my account statted
+16:06:36.712 [main] INFO  - Go to my account statted
+16:06:45.550 [main] INFO  - Go to my account statted
+16:30:13.081 [main] INFO  - Go to my account statted
+16:30:18.503 [main] INFO  - Go to my account statted
+16:31:36.105 [main] INFO  - Go to my account statted
+16:31:36.739 [main] INFO  - Entering email and password.. 
+16:31:37.090 [main] INFO  - clicked on login button...
+16:31:41.243 [main] INFO  - Go to my account statted
+16:31:41.923 [main] INFO  - Entering email and password.. 
+16:31:42.303 [main] INFO  - clicked on login button...
+16:32:36.440 [main] INFO  - Go to my account statted
+16:32:37.195 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:32:37.199 [main] DEBUG - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:32:37.201 [main] DEBUG - Parsing relationship: /_rels/.rels
+16:32:37.455 [main] TRACE - Loading type system org.apache.poi.schemas.ooxml.system.ooxml
+16:32:37.459 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+16:32:37.460 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLLANG
+16:32:37.461 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+16:32:37.461 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+16:32:37.463 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+16:32:37.479 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
+16:32:37.480 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+16:32:37.488 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
+16:32:37.490 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLLANG
+16:32:37.491 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLLANG
+16:32:37.493 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+16:32:37.494 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
+16:32:37.496 [main] TRACE - Reading unresolved handles for type system org.apache.poi.schemas.ooxml.system.ooxml
+16:32:37.576 [main] TRACE - Finished loading type system org.apache.poi.schemas.ooxml.system.ooxml
+16:32:37.577 [main] TRACE - Resolving type for handle themefd26doctype
+16:32:37.667 [main] TRACE - Resolving type for handle stylesheet5d8bdoctype
+16:32:37.678 [main] TRACE - Resolving type for handle ctstylesheet4257type
+16:32:37.686 [main] TRACE - Resolving type for handle ctfonts6623type
+16:32:37.692 [main] TRACE - Resolving type for handle ctfont14d8type
+16:32:37.701 [main] TRACE - Resolving type for handle ctfills2c6ftype
+16:32:37.704 [main] TRACE - Resolving type for handle ctfill550ctype
+16:32:37.707 [main] TRACE - Resolving type for handle ctborders0d66type
+16:32:37.710 [main] TRACE - Resolving type for handle ctborderf935type
+16:32:37.715 [main] TRACE - Resolving type for handle ctcellxfs1322type
+16:32:37.719 [main] TRACE - Resolving type for handle ctxf97f7type
+16:32:37.724 [main] TRACE - Resolving type for handle ctcellstylexfsa81ftype
+16:32:37.727 [main] TRACE - Resolving type for handle ctdxfsb26atype
+16:32:37.731 [main] TRACE - Resolving type for handle cttablestyles872ftype
+16:32:37.736 [main] TRACE - Resolving type for handle sstf81fdoctype
+16:32:37.773 [main] TRACE - Resolving type for handle ctsst44f3type
+16:32:37.792 [main] TRACE - Resolving type for handle ctrsta472type
+16:32:37.817 [main] DEBUG - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+16:32:37.818 [main] TRACE - Resolving type for handle workbookec17doctype
+16:32:37.824 [main] TRACE - Resolving type for handle ctworkbook83c3type
+16:32:37.832 [main] TRACE - Resolving type for handle ctsheets49fdtype
+16:32:37.835 [main] TRACE - Resolving type for handle ctsheet4dbetype
+16:32:37.838 [main] TRACE - Resolving type for handle strelationshipid1e94type
+16:32:37.841 [main] TRACE - Resolving type for handle worksheetf539doctype
+16:32:37.850 [main] TRACE - Resolving type for handle ctworksheet530dtype
+16:32:37.863 [main] TRACE - Resolving type for handle ctcols627ctype
+16:32:37.871 [main] TRACE - Resolving type for handle ctcola95ftype
+16:32:37.897 [main] TRACE - Resolving type for handle ctsheetdata8408type
+16:32:37.901 [main] TRACE - Resolving type for handle ctrowdd39type
+16:32:37.909 [main] TRACE - Resolving type for handle ctcell842btype
+16:32:37.923 [main] TRACE - Resolving type for handle stcellrefe4e0type
+16:32:37.932 [main] TRACE - Resolving type for handle cthyperlinks6416type
+16:32:37.936 [main] TRACE - Resolving type for handle cthyperlink0c85type
+16:32:37.947 [main] TRACE - Resolving type for handle stxstringf179type
+16:32:37.950 [main] TRACE - Resolving type for handle stcelltypebf95type
+16:32:47.016 [main] INFO  - Go to my account statted
+16:32:47.759 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:32:47.761 [main] DEBUG - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:32:47.763 [main] DEBUG - Parsing relationship: /_rels/.rels
+16:32:47.795 [main] DEBUG - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+16:32:56.700 [main] INFO  - Go to my account statted
+16:32:57.257 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:32:57.259 [main] DEBUG - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:32:57.262 [main] DEBUG - Parsing relationship: /_rels/.rels
+16:32:57.288 [main] DEBUG - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+16:33:09.230 [main] INFO  - Go to my account statted
+16:33:09.906 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:33:09.907 [main] DEBUG - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:33:09.911 [main] DEBUG - Parsing relationship: /_rels/.rels
+16:33:09.938 [main] DEBUG - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+16:33:22.085 [main] INFO  - Go to my account statted
+16:33:22.603 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:33:22.605 [main] DEBUG - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:33:22.607 [main] DEBUG - Parsing relationship: /_rels/.rels
+16:33:22.625 [main] DEBUG - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+16:52:18.519 [main] INFO  - Go to my account statted
+16:52:19.033 [main] INFO  - Entering email and password.. 
+16:52:19.394 [main] INFO  - clicked on login button...
+16:52:29.755 [main] INFO  - Go to my account statted
+16:52:30.280 [main] INFO  - Entering email and password.. 
+16:52:30.637 [main] INFO  - clicked on login button...
+17:06:22.790 [main] INFO  - Go to my account statted
+17:06:23.350 [main] INFO  - Entering email and password.. 
+17:06:23.741 [main] INFO  - clicked on login button...
+17:09:38.754 [main] INFO  - Go to my account statted
+17:09:39.276 [main] INFO  - Entering email and password.. 
+17:09:39.626 [main] INFO  - clicked on login button...
+17:17:40.461 [main] INFO  - Go to my account statted
+17:17:40.987 [main] INFO  - Entering email and password.. 
+17:17:41.405 [main] INFO  - clicked on login button...
